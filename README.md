@@ -14,11 +14,11 @@ Whether you’re brushing up on fundamentals or exploring advanced topics, this 
 
 ## 📖 Contents
 - 🔹 **Core Python**
-  - Data types, loops, functions, OOP
+  - Data types, loops, functions, Lists, Dictionaries, Sets, Tuples
 - 🔹 **Popular Libraries**
   - NumPy, Pandas, Matplotlib, Seaborn
 - 🔹 **Advanced Topics**
-  - Machine Learning basics, TensorFlow, PyTorch
+  - TBA
 - 🔹 **Assignments**
   - Practice problems with solutions
 
