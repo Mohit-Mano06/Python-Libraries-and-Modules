@@ -1,0 +1,13 @@
+1) Python Basics
+
+2) Libraries and types
+
+3) Lists, Tuples, Dicts 
+
+4) Functions, Lambda, Maps, Filter
+
+5) Standard Library modules
+
+6) File handling, operations and path 
+    6.1 - **IMPORTANT** (How to read number of lines, words, characters from a file)
+

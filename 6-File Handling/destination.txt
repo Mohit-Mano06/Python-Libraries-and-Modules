@@ -1,0 +1,10 @@
+Hellow How are you?
+i am good
+Mohit is my name
+Welcome to my text file
+
+Append operation taking place!
+First line 
+Second line 
+Third line
+
